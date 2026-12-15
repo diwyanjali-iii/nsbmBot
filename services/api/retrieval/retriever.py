@@ -49,7 +49,7 @@ class QdrantRetriever:
         collection_name: str,
         embedder: EmbeddingProvider,
     ) -> None:
-        self._client = QdrantClient(url=qdrant_url, timeout=5.0)
+        self._client = QdrantClient(url=qdrant_url, timeout=5.0, check_compatibility=False)
         self._collection = collection_name
         self._embedder = embedder
 

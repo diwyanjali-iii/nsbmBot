@@ -1,0 +1,64 @@
+- doc_id: "foc-prog-bsc-software-engineering"
+  title: "BSc (Hons) Software Engineering"
+  category: programme
+  faculty: computing
+  source_url: "https://nsbm.ac.lk/faculty-of-computing/bsc-hons-software-engineering"
+  approved_by: "marketing-lead"
+  approved_on: "2026-11-30"
+  effective_from: "2026-11-30"
+  version: 3
+  language: en
+  tags: [undergraduate, software-engineering, intake-2027]
+  file: "foc-prog-bsc-software-engineering.md"
+
+- doc_id: "foc-prog-bsc-computer-science"
+  title: "BSc (Hons) Computer Science & Data Science"
+  category: programme
+  faculty: computing
+  source_url: "https://nsbm.ac.lk/faculty-of-computing/bsc-hons-computer-science"
+  approved_by: "marketing-lead"
+  approved_on: "2026-11-30"
+  effective_from: "2026-11-30"
+  version: 2
+  language: en
+  tags: [undergraduate, computer-science, data-science]
+  file: "foc-prog-bsc-computer-science.md"
+
+- doc_id: "foc-adm-entry-requirements"
+  title: "Faculty of Computing Entry Requirements & Intakes"
+  category: admission
+  faculty: computing
+  source_url: "https://nsbm.ac.lk/faculty-of-computing/admissions"
+  approved_by: "admissions-lead"
+  approved_on: "2026-11-30"
+  effective_from: "2026-11-30"
+  version: 2
+  language: en
+  tags: [admissions, entry-requirements, intakes]
+  file: "foc-adm-entry-requirements.md"
+
+- doc_id: "foc-fac-labs-and-campus"
+  title: "Computing Laboratories & Campus Facilities"
+  category: facility
+  faculty: computing
+  source_url: "https://nsbm.ac.lk/faculty-of-computing/facilities"
+  approved_by: "marketing-lead"
+  approved_on: "2026-11-30"
+  effective_from: "2026-11-30"
+  version: 1
+  language: en
+  tags: [facilities, labs, library, campus]
+  file: "foc-fac-labs-and-campus.md"
+
+- doc_id: "foc-cnt-contact-and-location"
+  title: "Faculty of Computing Contact & Location"
+  category: contact
+  faculty: computing
+  source_url: "https://nsbm.ac.lk/contact"
+  approved_by: "marketing-lead"
+  approved_on: "2026-11-30"
+  effective_from: "2026-11-30"
+  version: 1
+  language: en
+  tags: [contact, location, hours]
+  file: "foc-cnt-contact-and-location.md"

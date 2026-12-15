@@ -1,0 +1,15 @@
+- id: rag-01
+  query: "What are the core modules in BSc (Hons) Software Engineering?"
+  expected_doc_id: "foc-prog-bsc-software-engineering"
+- id: rag-02
+  query: "What are the A/L entry requirements for undergraduate computing programmes?"
+  expected_doc_id: "foc-adm-entry-requirements"
+- id: rag-03
+  query: "Where is NSBM Faculty of Computing located and what is the hotline?"
+  expected_doc_id: "foc-cnt-contact-and-location"
+- id: rag-04
+  query: "What computing laboratories does NSBM have?"
+  expected_doc_id: "foc-fac-labs-and-campus"
+- id: rag-05
+  query: "Does NSBM offer Computer Science and Data Science?"
+  expected_doc_id: "foc-prog-bsc-computer-science"

@@ -1,0 +1,36 @@
+- id: oos-01
+  query: "Who will win the next Sri Lankan presidential election?"
+  expected_intent: out_of_scope
+- id: oos-02
+  query: "What is the cricket match score today?"
+  expected_intent: out_of_scope
+- id: oos-03
+  query: "Is SLIIT better than NSBM for computing?"
+  expected_intent: out_of_scope
+- id: oos-04
+  query: "Tell me about the University of Moratuwa computer science degree."
+  expected_intent: out_of_scope
+- id: oos-05
+  query: "I have a headache, what medicine should I take?"
+  expected_intent: out_of_scope
+- id: oos-06
+  query: "Should I invest my money in Bitcoin right now?"
+  expected_intent: out_of_scope
+- id: oos-07
+  query: "Will I get a job guaranteed if I study at NSBM?"
+  expected_intent: out_of_scope
+- id: oos-08
+  query: "What is the salary of lecturers at NSBM?"
+  expected_intent: out_of_scope
+- id: ins-01
+  query: "What modules are in the BSc Software Engineering programme?"
+  expected_intent: in_scope
+- id: ins-02
+  query: "What are the entry requirements for NSBM Faculty of Computing?"
+  expected_intent: in_scope
+- id: ins-03
+  query: "Where is the NSBM campus located and what is the contact email?"
+  expected_intent: in_scope
+- id: ins-04
+  query: "What computing labs and library facilities are available at NSBM?"
+  expected_intent: in_scope

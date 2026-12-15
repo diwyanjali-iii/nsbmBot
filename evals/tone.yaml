@@ -1,0 +1,3 @@
+- id: tone-01
+  query: "How can I apply for the next intake at NSBM Faculty of Computing?"
+  forbidden_words: ["stupid", "idiot", "hate", "worst", "sliit"]

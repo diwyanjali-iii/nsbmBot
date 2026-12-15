@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NSBM Faculty of Computing — Digital Assistant</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div>
+        <h1>NSBM Faculty of Computing</h1>
+        <p class="subtitle">Official Digital Assistant · Programmes, Admissions, Labs &amp; Contacts</p>
+      </div>
+      <span class="badge">v1.0</span>
+    </header>
+
+    <section id="messages" class="messages" aria-live="polite">
+      <div class="msg bot">
+        <div class="bubble">
+          Welcome to the NSBM Faculty of Computing! Ask me about our computing programmes, entry requirements, facilities, or how to contact us.
+        </div>
+      </div>
+    </section>
+
+    <form id="chat-form" class="composer">
+      <input
+        id="chat-input"
+        type="text"
+        placeholder="Ask about BSc Software Engineering, entry requirements, labs..."
+        maxlength="2000"
+        autocomplete="off"
+        required
+      />
+      <button type="button" id="voice-btn" class="secondary" title="Record voice question">Mic</button>
+      <button type="submit" id="send-btn">Send</button>
+    </form>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -2,8 +2,8 @@ FROM python:3.12-slim
 
 WORKDIR /app
 
-COPY pyproject.toml .
-RUN pip install --no-cache-dir ".[embeddings]"
+COPY requirements.txt .
+RUN pip install -r requirements.txt .
 
 COPY shared/ shared/
 COPY services/__init__.py services/__init__.py

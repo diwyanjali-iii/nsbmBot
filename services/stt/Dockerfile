@@ -4,8 +4,8 @@ WORKDIR /app
 
 RUN apt-get update && apt-get install -y --no-install-recommends curl ffmpeg && rm -rf /var/lib/apt/lists/*
 
-COPY pyproject.toml .
-RUN pip install --no-cache-dir ".[stt]"
+COPY requirements.txt .
+RUN pip install -r requirements.txt .
 
 COPY shared/ shared/
 COPY services/__init__.py services/__init__.py

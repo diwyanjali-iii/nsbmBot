@@ -24,6 +24,19 @@
   tags: [undergraduate, computer-science, data-science]
   file: "foc-prog-bsc-computer-science.md"
 
+- doc_id: "foc-prog-bsc-artificial-intelligence"
+  title: "BSc (Hons) Artificial Intelligence (University of Plymouth, UK)"
+  category: programme
+  faculty: computing
+  source_url: "https://www.nsbm.ac.lk/course/bsc-hons-artificial-intelligence-plymouth-university-uk/"
+  approved_by: "faculty-of-computing"
+  approved_on: "2026-12-17"
+  effective_from: "2026-12-17"
+  version: 1
+  language: en
+  tags: [undergraduate, artificial-intelligence, machine-learning, plymouth, intake-2027]
+  file: "foc-prog-bsc-artificial-intelligence.md"
+
 - doc_id: "foc-adm-entry-requirements"
   title: "Faculty of Computing Entry Requirements & Intakes"
   category: admission

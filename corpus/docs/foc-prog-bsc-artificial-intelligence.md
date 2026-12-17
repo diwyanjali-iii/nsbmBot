@@ -65,8 +65,8 @@ Student loan facilities are available from the following partner banks:
 - **National Savings Bank (NSB)**
 - **NDB Bank**
 
-## BSc (Hons) Artificial Intelligence — Career Opportunities
-Graduates of the BSc (Hons) Artificial Intelligence (University of Plymouth) degree are prepared for 15 high-demand career pathways:
+## BSc (Hons) Artificial Intelligence — Career Opportunities & Job Roles (NSBM / Plymouth)
+Graduates of the University of Plymouth BSc (Hons) Artificial Intelligence degree at NSBM can pursue 15 official job roles and career pathways:
 - AI Engineer, Machine Learning Engineer, Data Scientist, Robotics Engineer, Computer Vision Engineer
 - AI Research Scientist, Data Analyst, Automation Specialist, AI Product Manager, Business Intelligence Developer
 - Algorithm Developer, Mechatronics Engineer, Cybersecurity Specialist, AI Ethics Consultant, Natural Language Processing Specialist

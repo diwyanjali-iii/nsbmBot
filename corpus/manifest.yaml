@@ -63,6 +63,71 @@
   tags: [undergraduate, data-science, machine-learning, statistics, plymouth, cs-ds-department, intake-2027]
   file: "foc-prog-bsc-data-science-plymouth.md"
 
+- doc_id: "foc-prog-bsc-computer-networks-plymouth"
+  title: "BSc (Hons) Computer Networks (University of Plymouth, UK)"
+  category: programme
+  faculty: computing
+  source_url: "https://www.nsbm.ac.lk/course/bsc-honours-in-computer-networks/"
+  approved_by: "faculty-of-computing"
+  approved_on: "2026-12-19"
+  effective_from: "2026-12-19"
+  version: 1
+  language: en
+  tags: [undergraduate, computer-networks, networking, cloud, plymouth, cn-security-department, intake-2027]
+  file: "foc-prog-bsc-computer-networks-plymouth.md"
+
+- doc_id: "foc-prog-bsc-computer-security-plymouth"
+  title: "BSc (Hons) Computer Security (University of Plymouth, UK)"
+  category: programme
+  faculty: computing
+  source_url: "https://www.nsbm.ac.lk/course/bsc-hons-in-computer-security/"
+  approved_by: "faculty-of-computing"
+  approved_on: "2026-12-19"
+  effective_from: "2026-12-19"
+  version: 1
+  language: en
+  tags: [undergraduate, computer-security, cybersecurity, ethical-hacking, plymouth, cn-security-department, intake-2027]
+  file: "foc-prog-bsc-computer-security-plymouth.md"
+
+- doc_id: "foc-prog-bsc-software-engineering-plymouth"
+  title: "BSc (Hons) Software Engineering (University of Plymouth, UK)"
+  category: programme
+  faculty: computing
+  source_url: "https://www.nsbm.ac.lk/course/bsc-hons-software-engineering/"
+  approved_by: "faculty-of-computing"
+  approved_on: "2026-12-19"
+  effective_from: "2026-12-19"
+  version: 1
+  language: en
+  tags: [undergraduate, software-engineering, full-stack, plymouth, se-is-department, intake-2027]
+  file: "foc-prog-bsc-software-engineering-plymouth.md"
+
+- doc_id: "foc-prog-bsc-technology-management-plymouth"
+  title: "BSc (Hons) Technology Management (University of Plymouth, UK)"
+  category: programme
+  faculty: computing
+  source_url: "https://www.nsbm.ac.lk/course/bsc-honours-in-technology-management/"
+  approved_by: "faculty-of-computing"
+  approved_on: "2026-12-19"
+  effective_from: "2026-12-19"
+  version: 1
+  language: en
+  tags: [undergraduate, technology-management, business-analytics, erp, plymouth, se-is-department, intake-2027]
+  file: "foc-prog-bsc-technology-management-plymouth.md"
+
+- doc_id: "foc-prog-bit-cyber-security-vu"
+  title: "Bachelor of Information Technology (Major in Cyber Security) (Victoria University, Australia)"
+  category: programme
+  faculty: computing
+  source_url: "https://www.nsbm.ac.lk/course/bachelor-of-information-technology-major-in-cyber-security-vu/"
+  approved_by: "faculty-of-computing"
+  approved_on: "2026-12-19"
+  effective_from: "2026-12-19"
+  version: 1
+  language: en
+  tags: [undergraduate, cyber-security, information-technology, victoria-university, vu, australia, cn-security-department, intake-2027]
+  file: "foc-prog-bit-cyber-security-vu.md"
+
 - doc_id: "foc-adm-entry-requirements"
   title: "Faculty of Computing Entry Requirements & Intakes"
   category: admission

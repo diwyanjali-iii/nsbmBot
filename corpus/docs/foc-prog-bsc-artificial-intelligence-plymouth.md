@@ -1,10 +1,8 @@
 # BSc (Hons) Artificial Intelligence — University of Plymouth (UK)
-The **BSc (Hons) Artificial Intelligence (University of Plymouth, UK)** programme at the **NSBM Faculty of Computing** is a three-year international undergraduate honours degree awarded by the **University of Plymouth, United Kingdom**, and delivered full-time at **NSBM Green University**.
-- **Faculty:** Faculty of Computing, NSBM Green University
-- **Department:** Department of Computer Science and Data Science
-- **Awarding University:** University of Plymouth, United Kingdom
-- **Duration:** 3 Years
-- **Study Mode:** Full Time
+Three-year international undergraduate honours degree awarded by the **University of Plymouth, United Kingdom**, delivered full-time at **NSBM Green University**.
+- **Department:** Department of Computer Science and Data Science (Faculty of Computing)
+- **Awarding Body:** University of Plymouth, United Kingdom
+- **Duration & Mode:** 3 Years, Full Time
 - **Official Programme Page:** https://www.nsbm.ac.lk/course/bsc-hons-artificial-intelligence-plymouth-university-uk/
 
 ## BSc (Hons) Artificial Intelligence (Plymouth, UK) — Programme Overview & Aims
@@ -72,10 +70,7 @@ Graduates of the University of Plymouth BSc (Hons) Artificial Intelligence degre
 - AI Research Scientist, Data Analyst, Automation Specialist, AI Product Manager, Business Intelligence Developer
 - Algorithm Developer, Mechatronics Engineer, Cybersecurity Specialist, AI Ethics Consultant, Natural Language Processing Specialist
 
-## BSc (Hons) Artificial Intelligence (Plymouth, UK) — How to Apply & Admissions Contact
-Prospective students can apply online for upcoming intakes (including the 2027 first intake) via the official NSBM portal:
+## BSc (Hons) Artificial Intelligence (Plymouth, UK) — How to Apply
+Prospective students can apply online for upcoming intakes (including the 2027 first intake) of the University of Plymouth BSc (Hons) Artificial Intelligence degree via the official NSBM portal:
 - **Online Enrollment Portal:** https://portal.nsbm.ac.lk/NSBM_INTRASERVE/enroll/index.html?programme_id=45
-- **Campus Location:** NSBM Green University, Mahenwaththa, Pitipana, Homagama, Sri Lanka
-- **Admissions Hotline:** +94 11 544 5000
-- **General Inquiries Email:** inquiries@nsbm.ac.lk
-- **Faculty of Computing Email:** computing@nsbm.ac.lk
+- **Inquiries:** Contact NSBM Admissions (`inquiries@nsbm.ac.lk`) for intake dates and registration support.

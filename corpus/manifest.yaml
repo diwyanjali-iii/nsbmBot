@@ -37,6 +37,19 @@
   tags: [undergraduate, artificial-intelligence, machine-learning, plymouth, intake-2027]
   file: "foc-prog-bsc-artificial-intelligence.md"
 
+- doc_id: "foc-prog-bsc-computer-science-ugc"
+  title: "Bachelor of Science Honours in Computer Science (NSBM / UGC)"
+  category: programme
+  faculty: computing
+  source_url: "https://www.nsbm.ac.lk/course/bachelor-of-science-honours-in-computer-science-bsc-honours-in-computer-science-ugc/"
+  approved_by: ""
+  approved_on: ""
+  effective_from: ""
+  version: 1
+  language: en
+  tags: [undergraduate, computer-science, nsbm, ugc]
+  file: "foc-prog-bsc-computer-science-ugc.md"
+
 - doc_id: "foc-adm-entry-requirements"
   title: "Faculty of Computing Entry Requirements & Intakes"
   category: admission

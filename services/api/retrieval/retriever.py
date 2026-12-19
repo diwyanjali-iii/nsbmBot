@@ -49,7 +49,12 @@ class QdrantRetriever:
         collection_name: str,
         embedder: EmbeddingProvider,
     ) -> None:
-        self._client = QdrantClient(url=qdrant_url, timeout=5.0, check_compatibility=False)
+        # Docker / remote Qdrant:
+        # self._client = QdrantClient(url=qdrant_url, timeout=5.0, check_compatibility=False)
+        if qdrant_url.startswith(("http://", "https://")):
+            self._client = QdrantClient(url=qdrant_url, timeout=5.0, check_compatibility=False)
+        else:
+            self._client = QdrantClient(path=qdrant_url)
         self._collection = collection_name
         self._embedder = embedder
 

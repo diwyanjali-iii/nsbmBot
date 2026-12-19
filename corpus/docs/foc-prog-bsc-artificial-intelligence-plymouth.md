@@ -34,22 +34,16 @@ Year 1 of the University of Plymouth BSc (Hons) Artificial Intelligence degree a
 - Fundamentals of Data Communication and Security
 - Object-Oriented Programming with C#
 
-## BSc (Hons) Artificial Intelligence (Plymouth, UK) — Year 2 Modules
-Year 2 of the University of Plymouth BSc (Hons) Artificial Intelligence degree at NSBM covers 6 core AI modules:
-- Advanced Mathematics for AI
-- Information Management and Retrieval
-- Algorithms for Machine Learning
-- Evolutionary Computing
-- Applied Group Project in Emerging Technologies
-- Natural Language Processing
+## BSc (Hons) Artificial Intelligence (Plymouth, UK) — Year 2 & Year 3 (Final Year) Modules
+Year 2 and Year 3 (final year) modules of the University of Plymouth BSc (Hons) Artificial Intelligence degree at NSBM:
+- **Year 2 (6 modules):** Advanced Mathematics for AI; Information Management and Retrieval; Algorithms for Machine Learning; Evolutionary Computing; Applied Group Project in Emerging Technologies; Natural Language Processing.
+- **Year 3 / Final Year (5 modules):** AI and Machine Learning; Full Stack Development; Computing Individual Project; Large Language Models and Generative AI; Big Data Analytics.
 
-## BSc (Hons) Artificial Intelligence (Plymouth, UK) — Year 3 Modules
-Year 3 (final year) of the University of Plymouth BSc (Hons) Artificial Intelligence degree at NSBM covers 5 advanced AI modules:
-- AI and Machine Learning
-- Full Stack Development
-- Computing Individual Project
-- Large Language Models and Generative AI
-- Big Data Analytics
+## BSc (Hons) Artificial Intelligence (Plymouth, UK) — Career Opportunities, Jobs & Graduate Career Paths
+Graduates of the University of Plymouth BSc (Hons) Artificial Intelligence degree at NSBM can pursue 15 official job roles and career pathways:
+- AI Engineer, Machine Learning Engineer, Data Scientist, Robotics Engineer, Computer Vision Engineer
+- AI Research Scientist, Data Analyst, Automation Specialist, AI Product Manager, Business Intelligence Developer
+- Algorithm Developer, Mechatronics Engineer, Cybersecurity Specialist, AI Ethics Consultant, Natural Language Processing Specialist
 
 ## BSc (Hons) Artificial Intelligence (Plymouth, UK) — Entry Qualifications & Pathways
 Admission eligibility for the University of Plymouth BSc (Hons) Artificial Intelligence degree at NSBM:
@@ -63,12 +57,6 @@ Student loan facilities are available from the following partner banks:
 - **Bank of Ceylon (BOC)**
 - **National Savings Bank (NSB)**
 - **NDB Bank**
-
-## BSc (Hons) Artificial Intelligence (Plymouth, UK) — Career Opportunities & Job Roles
-Graduates of the University of Plymouth BSc (Hons) Artificial Intelligence degree at NSBM can pursue 15 official job roles and career pathways:
-- AI Engineer, Machine Learning Engineer, Data Scientist, Robotics Engineer, Computer Vision Engineer
-- AI Research Scientist, Data Analyst, Automation Specialist, AI Product Manager, Business Intelligence Developer
-- Algorithm Developer, Mechatronics Engineer, Cybersecurity Specialist, AI Ethics Consultant, Natural Language Processing Specialist
 
 ## BSc (Hons) Artificial Intelligence (Plymouth, UK) — How to Apply
 Prospective students can apply online for upcoming intakes (including the 2027 first intake) of the University of Plymouth BSc (Hons) Artificial Intelligence degree via the official NSBM portal:

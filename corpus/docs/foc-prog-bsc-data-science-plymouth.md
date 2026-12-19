@@ -35,22 +35,16 @@ Year 1 of the University of Plymouth BSc (Hons) Data Science degree at NSBM cove
 - System Analysis and Design
 - Object-Oriented Programming with C#
 
-## BSc (Hons) Data Science (Plymouth, UK) — Year 2 Modules
-Year 2 of the University of Plymouth BSc (Hons) Data Science degree at NSBM covers 6 specialized modules:
-- Computational Theory and Statistics for Computing
-- Information Management & Retrieval
-- Data Programming with R
-- Statistics for Data Science
-- Applied Group Project in Emerging Technologies
-- Natural Language Processing
+## BSc (Hons) Data Science (Plymouth, UK) — Year 2 & Year 3 (Final Year) Modules
+Year 2 and Year 3 (final year) modules of the University of Plymouth BSc (Hons) Data Science degree at NSBM:
+- **Year 2 (6 modules):** Computational Theory and Statistics for Computing; Information Management & Retrieval; Data Programming with R; Statistics for Data Science; Applied Group Project in Emerging Technologies; Natural Language Processing.
+- **Year 3 / Final Year (5 modules):** AI and Machine Learning; Full Stack Development; Computing Individual Project; Large Language Models and Generative AI; Big Data Analytics.
 
-## BSc (Hons) Data Science (Plymouth, UK) — Year 3 Modules
-Year 3 (final year) of the University of Plymouth BSc (Hons) Data Science degree at NSBM covers 5 advanced modules:
-- AI and Machine Learning
-- Full Stack Development
-- Computing Individual Project
-- Large Language Models and Generative AI
-- Big Data Analytics
+## BSc (Hons) Data Science (Plymouth, UK) — Career Opportunities, Jobs & Graduate Career Paths
+Graduates of the University of Plymouth BSc (Hons) Data Science degree at NSBM are prepared for 11 official career roles across data science, AI, analytics, and research, supported by NSBM career fairs and job portal access:
+- Data Scientist, Machine Learning Engineer, Business Intelligence Engineer, Consultant
+- Web Analytics Engineer, Software Engineer, Deployment Engineer, Computer Scientist
+- Research Engineer, Research Scholar, Robotics Engineer
 
 ## BSc (Hons) Data Science (Plymouth, UK) — Entry Qualifications & Pathways
 Admission eligibility for the University of Plymouth BSc (Hons) Data Science degree at NSBM:
@@ -64,12 +58,6 @@ Student loan facilities are available from the following partner banks:
 - **Bank of Ceylon (BOC)**
 - **National Savings Bank (NSB)**
 - **NDB Bank**
-
-## BSc (Hons) Data Science (Plymouth, UK) — Career Opportunities & Job Roles
-Graduates of the University of Plymouth BSc (Hons) Data Science degree at NSBM are prepared for 11 official career roles across data science, AI, analytics, and research, supported by NSBM career fairs and job portal access:
-- Data Scientist, Machine Learning Engineer, Business Intelligence Engineer, Consultant
-- Web Analytics Engineer, Software Engineer, Deployment Engineer, Computer Scientist
-- Research Engineer, Research Scholar, Robotics Engineer
 
 ## BSc (Hons) Data Science (Plymouth, UK) — How to Apply
 Prospective students can apply online for the University of Plymouth BSc (Hons) Data Science degree via the official NSBM portal:

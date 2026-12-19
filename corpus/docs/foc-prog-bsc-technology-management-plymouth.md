@@ -35,22 +35,15 @@ Year 1 of the University of Plymouth BSc (Hons) Technology Management degree at 
 - System Analysis and Design
 - Object-Oriented Programming with C#
 
-## BSc (Hons) Technology Management (Plymouth, UK) — Year 2 Modules
-Year 2 of the University of Plymouth BSc (Hons) Technology Management degree at NSBM covers 6 specialized modules:
-- Software Development Tools and Practices
-- Information Management & Retrieval
-- Business Analytics and Digital Decision Making
-- Topics in Business Analysis and Intelligence
-- Applied Group Project in Emerging Technologies
-- Smart Cloud and AI Driven ERP Systems
+## BSc (Hons) Technology Management (Plymouth, UK) — Year 2 & Year 3 (Final Year) Modules
+Year 2 and Year 3 (final year) modules of the University of Plymouth BSc (Hons) Technology Management degree at NSBM:
+- **Year 2 (6 modules):** Software Development Tools and Practices; Information Management & Retrieval; Business Analytics and Digital Decision Making; Topics in Business Analysis and Intelligence; Applied Group Project in Emerging Technologies; Smart Cloud and AI Driven ERP Systems.
+- **Year 3 / Final Year (5 modules):** Enterprise, Innovations and Creativity; Full Stack Development; Computing Individual Project; HCI, Computer Graphics and Visualization; Software Project Management.
 
-## BSc (Hons) Technology Management (Plymouth, UK) — Year 3 Modules
-Year 3 (final year) of the University of Plymouth BSc (Hons) Technology Management degree at NSBM covers 5 advanced modules:
-- Enterprise, Innovations and Creativity
-- Full Stack Development
-- Computing Individual Project
-- HCI, Computer Graphics and Visualization
-- Software Project Management
+## BSc (Hons) Technology Management (Plymouth, UK) — Career Opportunities, Jobs & Graduate Career Paths
+Graduates of the University of Plymouth BSc (Hons) Technology Management degree at NSBM are prepared for 10 official career roles in information systems, business analysis, and technology management, supported by NSBM career guidance:
+- Business Analyst, Systems Analyst, IT Consultant, ERP Consultant, IT Project Manager
+- Software Engineer, Quality Assurance Engineer, UI Engineer, Web Designer, IT Manager
 
 ## BSc (Hons) Technology Management (Plymouth, UK) — Entry Qualifications & Pathways
 Admission eligibility for the University of Plymouth BSc (Hons) Technology Management degree at NSBM:
@@ -64,11 +57,6 @@ Student loan facilities are available from the following partner banks:
 - **Bank of Ceylon (BOC)**
 - **National Savings Bank (NSB)**
 - **NDB Bank**
-
-## BSc (Hons) Technology Management (Plymouth, UK) — Career Opportunities & Job Roles
-Graduates of the University of Plymouth BSc (Hons) Technology Management degree at NSBM are prepared for 10 official career roles in information systems, business analysis, and technology management, supported by NSBM career guidance:
-- Business Analyst, Systems Analyst, IT Consultant, ERP Consultant, IT Project Manager
-- Software Engineer, Quality Assurance Engineer, UI Engineer, Web Designer, IT Manager
 
 ## BSc (Hons) Technology Management (Plymouth, UK) — How to Apply
 Prospective students can apply online for the University of Plymouth BSc (Hons) Technology Management degree via the official NSBM portal:

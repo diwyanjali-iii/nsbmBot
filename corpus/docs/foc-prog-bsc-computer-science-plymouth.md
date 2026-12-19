@@ -35,22 +35,16 @@ Year 1 of the University of Plymouth BSc (Hons) Computer Science degree at NSBM 
 - System Analysis and Design
 - Object-Oriented Programming with C#
 
-## BSc (Hons) Computer Science (Plymouth, UK) — Year 2 Modules
-Year 2 of the University of Plymouth BSc (Hons) Computer Science degree at NSBM covers 6 core modules:
-- Computational Theory and Statistics for Computing
-- Information Management & Retrieval
-- Introduction to IoT and Cloud Computing
-- Mobile Application Development and DevOps
-- Applied Group Project in Emerging Technologies
-- Software Development Tools and Practices
+## BSc (Hons) Computer Science (Plymouth, UK) — Year 2 & Year 3 (Final Year) Modules
+Year 2 and Year 3 (final year) modules of the University of Plymouth BSc (Hons) Computer Science degree at NSBM:
+- **Year 2 (6 modules):** Computational Theory and Statistics for Computing; Information Management & Retrieval; Introduction to IoT and Cloud Computing; Mobile Application Development and DevOps; Applied Group Project in Emerging Technologies; Software Development Tools and Practices.
+- **Year 3 / Final Year (5 modules):** AI and Machine Learning; Full Stack Development; Computing Individual Project; HCI, Computer Graphics and Visualization; Big Data Analytics.
 
-## BSc (Hons) Computer Science (Plymouth, UK) — Year 3 Modules
-Year 3 (final year) of the University of Plymouth BSc (Hons) Computer Science degree at NSBM covers 5 advanced modules:
-- AI and Machine Learning
-- Full Stack Development
-- Computing Individual Project
-- HCI, Computer Graphics and Visualization
-- Big Data Analytics
+## BSc (Hons) Computer Science (Plymouth, UK) — Career Opportunities, Jobs & Graduate Career Paths
+Graduates of the University of Plymouth BSc (Hons) Computer Science degree at NSBM are prepared for 9 official career roles across software, data, and emerging computing, supported by NSBM career guidance:
+- Software Engineer, Systems Analyst, Quality Assurance Engineer
+- Computer Scientist, UI Engineer, Big Data Engineer
+- Database Engineer, Web Designer, Data Scientist
 
 ## BSc (Hons) Computer Science (Plymouth, UK) — Entry Qualifications & Pathways
 Admission eligibility for the University of Plymouth BSc (Hons) Computer Science degree at NSBM:
@@ -64,12 +58,6 @@ Student loan facilities are available from the following partner banks:
 - **Bank of Ceylon (BOC)**
 - **National Savings Bank (NSB)**
 - **NDB Bank**
-
-## BSc (Hons) Computer Science (Plymouth, UK) — Career Opportunities & Job Roles
-Graduates of the University of Plymouth BSc (Hons) Computer Science degree at NSBM are prepared for 9 official career roles across software, data, and emerging computing, supported by NSBM career guidance:
-- Software Engineer, Systems Analyst, Quality Assurance Engineer
-- Computer Scientist, UI Engineer, Big Data Engineer
-- Database Engineer, Web Designer, Data Scientist
 
 ## BSc (Hons) Computer Science (Plymouth, UK) — How to Apply
 Prospective students can apply online for the University of Plymouth BSc (Hons) Computer Science degree via the official NSBM portal:

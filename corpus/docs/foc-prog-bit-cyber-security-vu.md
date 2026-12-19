@@ -35,8 +35,8 @@ Year 2 of the Victoria University (VU) Bachelor of Information Technology (Major
 - ICT Change Management
 - IT Profession and Ethics
 
-## BIT Cyber Security (Victoria University, Australia) — Year 3 Modules
-Year 3 (final year) of the Victoria University (VU) Bachelor of Information Technology (Major in Cyber Security) covers 8 advanced modules:
+## BIT Cyber Security (Victoria University, Australia) — Year 3 Modules (Final Year Curriculum)
+The Year 3 (final year) curriculum and modules of the Victoria University (VU) Bachelor of Information Technology (Major in Cyber Security) covers 8 advanced modules:
 - Capstone Project 1
 - Capstone Project 2
 - ICT Business Analytics and Data Visualization
@@ -45,6 +45,13 @@ Year 3 (final year) of the Victoria University (VU) Bachelor of Information Tech
 - Virtualization in Computing
 - Small IT Business
 - Data Analytics for Cyber Security
+
+## BIT Cyber Security (Victoria University, Australia) — Career Opportunities, Jobs & Graduate Career Paths
+Graduates of the Victoria University (VU) BIT (Major in Cyber Security) degree can pursue 19 official career roles:
+- Information Security Analyst, IT Auditor, Security Systems Administrator, Penetration Tester, Security Engineer
+- Security Architect, Cryptography Engineer, Malware Analyst, Computer Forensics Analyst, Data Recovery Professional
+- SOC Analyst, Blockchain Developer, Cyber Security Risk Analyst, Threat & Vulnerability Analyst
+- Cyber Security Specialist, Cyber Security Consultant, Cloud Security Engineer, Network Security Engineer, Mobile and Web Applications Developer
 
 ## BIT Cyber Security (Victoria University, Australia) — Academic Entry Qualifications
 To qualify for Year 1 admission to the Victoria University (VU) BIT Cyber Security degree at NSBM, applicants must meet one of the following (and may face a preliminary interview):
@@ -65,13 +72,6 @@ Student loan facilities are available from the following partner banks:
 - **Bank of Ceylon (BOC)**
 - **National Savings Bank (NSB)**
 - **NDB Bank**
-
-## BIT Cyber Security (Victoria University, Australia) — Career Opportunities & Job Roles
-Graduates of the Victoria University (VU) BIT (Major in Cyber Security) degree can pursue 19 official career roles:
-- Information Security Analyst, IT Auditor, Security Systems Administrator, Penetration Tester, Security Engineer
-- Security Architect, Cryptography Engineer, Malware Analyst, Computer Forensics Analyst, Data Recovery Professional
-- SOC Analyst, Blockchain Developer, Cyber Security Risk Analyst, Threat & Vulnerability Analyst
-- Cyber Security Specialist, Cyber Security Consultant, Cloud Security Engineer, Network Security Engineer, Mobile and Web Applications Developer
 
 ## BIT Cyber Security (Victoria University, Australia) — How to Apply
 Prospective students can apply online for the Victoria University (Australia) Bachelor of Information Technology (Major in Cyber Security) via the official NSBM portal:

@@ -35,22 +35,15 @@ Year 1 of the University of Plymouth BSc (Hons) Computer Security degree at NSBM
 - System Analysis and Design
 - Object-Oriented Programming with C#
 
-## BSc (Hons) Computer Security (Plymouth, UK) — Year 2 Modules
-Year 2 of the University of Plymouth BSc (Hons) Computer Security degree at NSBM covers 6 specialized security and computing modules:
-- Information Management and Retrieval
-- Security Architecture and Cryptography
-- Introduction to IoT and Cloud Computing
-- Advanced Software Engineering
-- Applied Group Project in Emerging Technologies
-- Computer Networks
+## BSc (Hons) Computer Security (Plymouth, UK) — Year 2 & Year 3 (Final Year) Modules
+Year 2 and Year 3 (final year) modules of the University of Plymouth BSc (Hons) Computer Security degree at NSBM:
+- **Year 2 (6 modules):** Information Management and Retrieval; Security Architecture and Cryptography; Introduction to IoT and Cloud Computing; Advanced Software Engineering; Applied Group Project in Emerging Technologies; Computer Networks.
+- **Year 3 / Final Year (5 modules):** Digital Forensics and Malware Analysis; Security Operations and Incident Management; Computing Individual Project; Ethical Hacking; Advanced Computer Networking Infrastructure.
 
-## BSc (Hons) Computer Security (Plymouth, UK) — Year 3 Modules
-Year 3 (final year) of the University of Plymouth BSc (Hons) Computer Security degree at NSBM covers 5 advanced cybersecurity modules:
-- Digital Forensics and Malware Analysis
-- Security Operations and Incident Management
-- Computing Individual Project
-- Ethical Hacking
-- Advanced Computer Networking Infrastructure
+## BSc (Hons) Computer Security (Plymouth, UK) — Career Opportunities, Jobs & Graduate Career Paths
+Graduates of the University of Plymouth BSc (Hons) Computer Security degree at NSBM are prepared for 7 official career roles in cybersecurity, security operations, and digital forensics, supported by NSBM career guidance:
+- Security Engineer, Security Architect, Security Software Developer
+- Cryptanalyst, Security Analyst, Cryptographer, Security Administrator
 
 ## BSc (Hons) Computer Security (Plymouth, UK) — Entry Qualifications & Pathways
 Admission eligibility for the University of Plymouth BSc (Hons) Computer Security degree at NSBM:
@@ -64,11 +57,6 @@ Student loan facilities are available from the following partner banks:
 - **Bank of Ceylon (BOC)**
 - **National Savings Bank (NSB)**
 - **NDB Bank**
-
-## BSc (Hons) Computer Security (Plymouth, UK) — Career Opportunities & Job Roles
-Graduates of the University of Plymouth BSc (Hons) Computer Security degree at NSBM are prepared for 7 official career roles in cybersecurity, security operations, and digital forensics, supported by NSBM career guidance:
-- Security Engineer, Security Architect, Security Software Developer
-- Cryptanalyst, Security Analyst, Cryptographer, Security Administrator
 
 ## BSc (Hons) Computer Security (Plymouth, UK) — How to Apply
 Prospective students can apply online for the University of Plymouth BSc (Hons) Computer Security degree via the official NSBM portal:

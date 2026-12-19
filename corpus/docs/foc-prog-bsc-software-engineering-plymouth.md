@@ -32,22 +32,20 @@ Year 1 of the University of Plymouth BSc (Hons) Software Engineering degree at N
 - System Analysis and Design
 - Object-Oriented Programming with C#
 
-## BSc (Hons) Software Engineering (Plymouth, UK) — Year 2 Modules
-Year 2 of the University of Plymouth BSc (Hons) Software Engineering degree at NSBM covers 6 software engineering modules:
-- Software Engineering 02
-- Information Management and Retrieval
-- Computing Group Project
-- Introduction to IoT
-- Software Development Tools and Practices
-- Mobile Application Development
+## BSc (Hons) Software Engineering (Plymouth, UK) — Year 2 & Year 3 (Final Year) Modules
+Year 2 and Year 3 (final year) modules of the University of Plymouth BSc (Hons) Software Engineering degree at NSBM:
+- **Year 2 (6 modules):** Software Engineering 02; Information Management and Retrieval; Computing Group Project; Introduction to IoT; Software Development Tools and Practices; Mobile Application Development.
+- **Year 3 / Final Year (5 modules):** Computing Project; Full Stack Development; AI and Machine Learning; Software Project Management; HCI, Computer Graphics and Visualization.
 
-## BSc (Hons) Software Engineering (Plymouth, UK) — Year 3 Modules
-Year 3 (final year) of the University of Plymouth BSc (Hons) Software Engineering degree at NSBM covers 5 advanced modules:
-- Computing Project
-- Full Stack Development
-- AI and Machine Learning
-- Software Project Management
-- HCI, Computer Graphics and Visualization
+## BSc (Hons) Software Engineering (Plymouth, UK) — Career Opportunities, Jobs & Graduate Career Paths
+Graduates of the University of Plymouth BSc (Hons) Software Engineering degree at NSBM can pursue 7 official employment roles:
+- Software Engineer
+- Systems Analyst
+- Quality Assurance Engineer
+- UI Engineer
+- System Support Engineer
+- Web Designer
+- Database Engineer
 
 ## BSc (Hons) Software Engineering (Plymouth, UK) — Entry Qualifications & Pathways
 Admission eligibility for the University of Plymouth BSc (Hons) Software Engineering degree at NSBM:
@@ -61,16 +59,6 @@ Student loan facilities are available from the following partner banks:
 - **Bank of Ceylon (BOC)**
 - **National Savings Bank (NSB)**
 - **NDB Bank**
-
-## BSc (Hons) Software Engineering (Plymouth, UK) — Career Opportunities & Job Roles
-Graduates of the University of Plymouth BSc (Hons) Software Engineering degree at NSBM can pursue 7 official employment roles:
-- Software Engineer
-- Systems Analyst
-- Quality Assurance Engineer
-- UI Engineer
-- System Support Engineer
-- Web Designer
-- Database Engineer
 
 ## BSc (Hons) Software Engineering (Plymouth, UK) — How to Apply
 Prospective students can apply online for the University of Plymouth BSc (Hons) Software Engineering degree via the official NSBM portal:

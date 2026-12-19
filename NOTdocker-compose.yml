@@ -1,0 +1,99 @@
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.12.5
+    ports:
+      - "6333:6333"
+      - "6334:6334"
+    volumes:
+      - qdrant_data:/qdrant/storage
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sf http://localhost:6333/readyz || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    profiles: ["dev", "prod"]
+
+  stt:
+    build:
+      context: .
+      dockerfile: services/stt/Dockerfile
+    environment:
+      - STT_MODEL=${STT_MODEL:-small}
+      - INTERNAL_API_KEY=${INTERNAL_API_KEY:-change-me-internal-key}
+      - MAX_AUDIO_SECONDS=${MAX_AUDIO_SECONDS:-60}
+    ports:
+      - "8100:8100"
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sf http://localhost:8100/v1/health || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+    profiles: ["dev", "prod"]
+
+  tts:
+    build:
+      context: .
+      dockerfile: services/tts/Dockerfile
+    environment:
+      - TTS_VOICE=${TTS_VOICE:-en_US-amy-medium}
+      - INTERNAL_API_KEY=${INTERNAL_API_KEY:-change-me-internal-key}
+    ports:
+      - "8200:8200"
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sf http://localhost:8200/v1/health || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+    profiles: ["dev", "prod"]
+
+  api:
+    build:
+      context: .
+      dockerfile: services/api/Dockerfile
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      - QDRANT_URL=http://qdrant:6333
+      - STT_URL=http://stt:8100
+      - TTS_URL=http://tts:8200
+    ports:
+      - "8000:8000"
+    depends_on:
+      qdrant:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sf http://localhost:8000/v1/health || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    profiles: ["dev", "prod"]
+
+  web:
+    build:
+      context: .
+      dockerfile: services/web/Dockerfile
+    ports:
+      - "8080:80"
+    depends_on:
+      - api
+    profiles: ["dev", "prod"]
+
+  ingest:
+    build:
+      context: .
+      dockerfile: services/ingest/Dockerfile
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      - QDRANT_URL=http://qdrant:6333
+    volumes:
+      - ./corpus:/app/corpus:ro
+    depends_on:
+      qdrant:
+        condition: service_healthy
+    profiles: ["ingest"]
+
+volumes:
+  qdrant_data:

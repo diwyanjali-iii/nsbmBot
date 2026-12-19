@@ -14,9 +14,11 @@ services:
     profiles: ["dev", "prod"]
 
   stt:
-    build:
-      context: .
-      dockerfile: services/stt/Dockerfile
+    image: python:3.12-slim
+    working_dir: /app
+    volumes:
+      - .:/app
+    command: sh -c "apt-get update && apt-get install -y --no-install-recommends curl ffmpeg && pip install --no-cache-dir '.[stt]' && uvicorn services.stt.main:app --host 0.0.0.0 --port 8100"
     environment:
       - STT_MODEL=${STT_MODEL:-small}
       - INTERNAL_API_KEY=${INTERNAL_API_KEY:-change-me-internal-key}
@@ -31,9 +33,11 @@ services:
     profiles: ["dev", "prod"]
 
   tts:
-    build:
-      context: .
-      dockerfile: services/tts/Dockerfile
+    image: python:3.12-slim
+    working_dir: /app
+    volumes:
+      - .:/app
+    command: sh -c "apt-get update && apt-get install -y --no-install-recommends curl && pip install --no-cache-dir . && uvicorn services.tts.main:app --host 0.0.0.0 --port 8200"
     environment:
       - TTS_VOICE=${TTS_VOICE:-en_US-amy-medium}
       - INTERNAL_API_KEY=${INTERNAL_API_KEY:-change-me-internal-key}
@@ -47,9 +51,11 @@ services:
     profiles: ["dev", "prod"]
 
   api:
-    build:
-      context: .
-      dockerfile: services/api/Dockerfile
+    image: python:3.12-slim
+    working_dir: /app
+    volumes:
+      - .:/app
+    command: sh -c "apt-get update && apt-get install -y --no-install-recommends curl && pip install --no-cache-dir . && uvicorn services.api.main:app --host 0.0.0.0 --port 8000"
     env_file:
       - path: .env
         required: false
@@ -70,9 +76,10 @@ services:
     profiles: ["dev", "prod"]
 
   web:
-    build:
-      context: .
-      dockerfile: services/web/Dockerfile
+    image: nginx:1.27-alpine
+    volumes:
+      - ./services/web/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./services/web:/usr/share/nginx/html:ro
     ports:
       - "8080:80"
     depends_on:
@@ -80,16 +87,16 @@ services:
     profiles: ["dev", "prod"]
 
   ingest:
-    build:
-      context: .
-      dockerfile: services/ingest/Dockerfile
+    image: python:3.12-slim
+    working_dir: /app
+    volumes:
+      - .:/app
+    command: sh -c "pip install --no-cache-dir '.[embeddings]' && python -m services.ingest.main"
     env_file:
       - path: .env
         required: false
     environment:
       - QDRANT_URL=http://qdrant:6333
-    volumes:
-      - ./corpus:/app/corpus:ro
     depends_on:
       qdrant:
         condition: service_healthy

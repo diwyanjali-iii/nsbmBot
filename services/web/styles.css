@@ -69,18 +69,30 @@ body {
   align-items: center;
   gap: 12px;
   min-width: 0;
+  flex: 1;
 }
 
-.brand-mark {
-  width: 40px;
-  height: 40px;
-  border-radius: 11px;
-  background: rgba(255, 255, 255, 0.16);
-  border: 1px solid rgba(255, 255, 255, 0.24);
+.brand > div:not(.brand-logo) {
+  min-width: 0;
+  overflow: hidden;
+}
+
+.brand-logo {
+  background: #ffffff;
+  padding: 5px 9px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.14);
   display: flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
+}
+
+.brand-logo img {
+  display: block;
+  height: 34px;
+  width: auto;
+  object-fit: contain;
 }
 
 .topbar h1 {

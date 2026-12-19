@@ -8,22 +8,20 @@ const newChatBtn = document.getElementById("new-chat-btn");
 const statusPill = document.getElementById("status-pill");
 const statusText = document.getElementById("status-text");
 
-// Automatically use local FastAPI (:8000) when served by python -m http.server on :8080
-// (or opened via file://), and same-origin Nginx /v1 proxy in Docker/production.
-const isLocalDevServer =
+// Smart API base resolution: prefers same-origin /v1 proxy (Docker/Nginx/production)
+// and automatically falls back to http://127.0.0.1:8000 for local startup.sh runs.
+const isLoopback =
   window.location.protocol === "file:" ||
-  ((window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1") &&
-    window.location.port === "8080");
+  window.location.hostname === "localhost" ||
+  window.location.hostname === "127.0.0.1";
 
-const API_BASE =
+let apiBase =
   (typeof window.NSBM_API_BASE === "string" && window.NSBM_API_BASE.replace(/\/+$/, "")) ||
-  (isLocalDevServer ? "http://127.0.0.1:8000" : "");
+  (window.location.protocol === "file:" ? "http://127.0.0.1:8000" : "");
 
-const ENDPOINTS = {
-  chat: `${API_BASE}/v1/chat`,
-  voice: `${API_BASE}/v1/voice/query`,
-  health: `${API_BASE}/v1/health`,
-};
+function endpoint(path) {
+  return `${apiBase}${path}`;
+}
 
 const STARTER_PROMPTS = [
   "What modules are in Plymouth BSc Artificial Intelligence?",
@@ -48,16 +46,28 @@ function setStatus(state, label) {
 }
 
 async function checkApiHealth() {
-  try {
-    const resp = await fetch(ENDPOINTS.health, { method: "GET" });
-    if (resp.ok) {
-      setStatus("online", "Online");
-      return;
+  const candidates = apiBase
+    ? [apiBase]
+    : isLoopback
+      ? ["", "http://127.0.0.1:8000"]
+      : [""];
+
+  for (const base of candidates) {
+    try {
+      const resp = await fetch(`${base}/v1/health`, { method: "GET" });
+      if (resp.ok) {
+        apiBase = base;
+        setStatus("online", "Online");
+        return;
+      }
+    } catch {
+      // Try next candidate
     }
-    setStatus("offline", "Offline");
-  } catch {
-    setStatus("offline", "Offline");
   }
+  if (!apiBase && isLoopback && window.location.port === "8080") {
+    apiBase = "http://127.0.0.1:8000";
+  }
+  setStatus("offline", "Offline");
 }
 
 function setBusy(busy) {
@@ -414,8 +424,9 @@ async function sendChatMessage(message) {
   const typingEl = appendTypingIndicator();
   setBusy(true);
 
+  await healthReady;
   try {
-    const resp = await fetch(ENDPOINTS.chat, {
+    const resp = await fetch(endpoint("/v1/chat"), {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ message: trimmed, session_id: sessionId, channel: "web" }),
@@ -510,8 +521,9 @@ voiceBtn.addEventListener("click", async () => {
       const typingEl = appendTypingIndicator();
       setBusy(true);
 
+      await healthReady;
       try {
-        const resp = await fetch(ENDPOINTS.voice, { method: "POST", body: fd });
+        const resp = await fetch(endpoint("/v1/voice/query"), { method: "POST", body: fd });
         const data = await resp.json().catch(() => ({}));
         typingEl.remove();
 
@@ -556,5 +568,5 @@ voiceBtn.addEventListener("click", async () => {
 
 /* ---------- Boot ---------- */
 renderWelcome();
-checkApiHealth();
+const healthReady = checkApiHealth();
 inputEl.focus();

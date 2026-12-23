@@ -88,3 +88,16 @@
   language: en
   tags: [contact, location, hours]
   file: "foc-cnt-contact-and-location.md"
+
+- doc_id: "foc-prog-bsc-software-engineering-ugc"
+  title: "BSc (Honours) in Software Engineering (NSBM / UGC)"
+  category: programme
+  faculty: computing
+  source_url: "https://www.nsbm.ac.lk/course/bsc-honours-in-software-engineering/"
+  approved_by: ""
+  approved_on: ""
+  effective_from: ""
+  version: 1
+  language: en
+  tags: [undergraduate, software-engineering, nsbm, ugc]
+  file: "foc-prog-bsc-software-engineering-ugc.md"

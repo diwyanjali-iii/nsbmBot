@@ -3,13 +3,14 @@ Three-year Australian undergraduate IT degree awarded by **Victoria University (
 - **Department:** Department of Computer Networks and Security (Faculty of Computing)
 - **Awarding Body:** Victoria University (VU), Melbourne, Australia
 - **Duration & Mode:** 3 Years (26 modules), Full Time
+- **Melbourne Transfer:** Complete Year 1 at NSBM; Years 2 & 3 at NSBM or transfer to VU Melbourne, Australia
 - **Official Programme Page:** https://www.nsbm.ac.lk/course/bachelor-of-information-technology-major-in-cyber-security-vu/
 
-## BIT Cyber Security (Victoria University, Australia) — Programme Overview & Melbourne Pathway
-Jointly offered by Victoria University (top 2% globally; the only Australian university delivering Australian degrees with NSBM), this three-year Bachelor of Information Technology majoring in Cyber Security integrates specialized security modules throughout the degree to produce cybersecurity specialists.
-Key features & transfer pathway:
-- Complete Year 1 at NSBM Green University, then complete Year 2 and Year 3 either **at NSBM** or **at Victoria University in Melbourne, Australia**.
-- Builds a strong knowledge base and lifelong learning skills to defend cloud services, enterprise networks, and critical data against cyber threats.
+## BIT Cyber Security (Victoria University, Australia) — Overview & Melbourne Australia Transfer Pathway
+Jointly offered by Victoria University (top 2% globally; the only Australian university delivering Australian degrees with NSBM), this three-year VU BIT Cyber Security degree builds specialized cybersecurity expertise.
+Key features & Melbourne transfer pathway:
+- Complete Year 1 at NSBM Green University, then complete Year 2 and Year 3 either **at NSBM** or transfer to **Victoria University in Melbourne, Australia**.
+- Prepares graduates to protect cloud services, enterprise networks, and critical systems from cyber threats.
 
 ## BIT Cyber Security (Victoria University, Australia) — Year 1 Modules
 Year 1 of the Victoria University (VU) Bachelor of Information Technology (Major in Cyber Security) at NSBM covers 10 foundational modules:

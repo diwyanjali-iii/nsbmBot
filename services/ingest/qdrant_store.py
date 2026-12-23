@@ -10,7 +10,12 @@ class QdrantKnowledgeStore:
     """Manages Qdrant collection schema, versioned upserts, and document purges."""
 
     def __init__(self, qdrant_url: str, collection_name: str, embed_dim: int = 384) -> None:
-        self._client = QdrantClient(url=qdrant_url, timeout=10.0, check_compatibility=False)
+        # Docker / remote Qdrant:
+        # self._client = QdrantClient(url=qdrant_url, timeout=10.0, check_compatibility=False)
+        if qdrant_url.startswith(("http://", "https://")):
+            self._client = QdrantClient(url=qdrant_url, timeout=10.0, check_compatibility=False)
+        else:
+            self._client = QdrantClient(path=qdrant_url)
         self._collection = collection_name
         self._embed_dim = embed_dim
 
